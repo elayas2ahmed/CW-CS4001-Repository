@@ -1,107 +1,49 @@
-# GadgetShop – CS4001 Coursework
+# CS4001 Coursework — Gadget Shop
 
-Author: **Elayas Ahmed**  
-Module: **CS4001 Programming**  
-Repository: `https://github.com/elayas2ahmed/CW-CS4001-Repository`
+**Student:** Elayas Ahmed  
+**Module:** CC4001 Programming — Coursework 1  
+**Repository:** `https://github.com/elayas2ahmed/CW-CS4001-Repository`
 
-This is my implementation of the GadgetShop coursework for CS4001.  
-I built the system in Java using Swing, following the exact specification from the assignment brief.  
-The project contains four classes:
+## Files in this repository
+- `Gadget.java` — superclass for gadgets  
+- `Mobile.java` — subclass representing mobile phones  
+- `MP3.java` — subclass representing MP3 players  
+- `GadgetShop.java` — Swing GUI and `main` method  
+- `README.md` — run instructions and project overview  
+- `screenshots/` — folder for test evidence (if included)
 
-- `Gadget` – the base class for all gadgets  
-- `Mobile` – a subclass of `Gadget` representing a mobile phone  
-- `MP3` – a subclass of `Gadget` representing an MP3 player  
-- `GadgetShop` – the GUI class that manages an `ArrayList<Gadget>` and provides all user interaction
+## How to compile and run (Windows / Command Prompt / PowerShell / Git Bash)
 
-The GUI follows the layout I designed:
+1. Open a terminal and change to the project folder:
 
-- A **yellow background** with **black accents**
-- **Buttons at the top**
-- A **display/output area in the middle**
-- **Input fields at the bottom**
+   ```bash
+   cd "C:\elayasahmed\OneDrive - London Metropolitan University\gadgetshop1\GadgetShop"
+Compile all Java files:
 
----
-
-## 1. Files Included
-
-- `Gadget.java`
-- `Mobile.java`
-- `MP3.java`
-- `GadgetShop.java`
-- `README.md`
-
----
-
-## 2. How I Run This Project Using Command Prompt (Windows)
-
-### 2.1 Opening Command Prompt in the Project Folder
-
-To run the program from the command line, I open Command Prompt directly inside my project folder:
-
-1. I open **File Explorer**.
-2. I navigate to the folder containing all my `.java` files, for example:
-
-C:\elayasahmed\OneDrive - London Metropolitan University\gadgetshop1\GadgetShop
-
-3. I click the address bar, type:
-
-cmd
-
-…and press **Enter**.  
-This opens Command Prompt already inside the correct folder.
-
----
-
-### 2.2 Compiling the Java Files
-
-Inside Command Prompt, I compile everything with:
-
+bash
 javac *.java
+Run the program:
 
-
-If there are no errors, this creates `.class` files in the same folder.
-
----
-
-### 2.3 Running the Program
-
-Once compiled, I run the GUI using:
-
+bash
 java GadgetShop
+The GUI will launch. From there I can:
 
+Add Mobile and MP3 objects
 
-The GadgetShop window opens, and I can:
+Display all gadgets
 
-- Add mobiles and MP3 players  
-- Display all gadgets  
-- Make calls  
-- Download music  
+Make calls
 
----
+Download music
 
-## 3. How I Run This Project Using Git Bash
+Test validation and dialog boxes
 
-### 3.1 Opening Git Bash in the Project Folder
+Run instructions using BlueJ
+Open BlueJ and create a new project (e.g., CS4001_CW).
 
-1. I right‑click inside the project folder.
-2. I select **Git Bash Here**.
+Add the classes: Gadget, Mobile, MP3, GadgetShop.
 
-This opens Git Bash already pointing to the correct directory.
+Paste the code into each class and click Compile.
 
----
-
-### 3.2 Compiling the Java Files
-
-In Git Bash, I compile the project the same way:
-
-javac *.java
-
-
----
-
-### 3.3 Running the Program
-
-To launch the GUI:
-
-java GadgetShop
-
+To run the GUI:
+Right‑click GadgetShop → void main(String[] args) → Call.
