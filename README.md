@@ -10,7 +10,6 @@
 - `MP3.java` — subclass representing MP3 players  
 - `GadgetShop.java` — Swing GUI and `main` method  
 - `README.md` — run instructions and project overview  
-- `screenshots/` — folder for test evidence (if included)
 
 ## How to compile and run (Windows / Command Prompt / PowerShell / Git Bash)
 
