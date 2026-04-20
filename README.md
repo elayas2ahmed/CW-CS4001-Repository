@@ -43,13 +43,9 @@ To run the program from the command line, I open Command Prompt directly inside 
 
 C:\elayasahmed\OneDrive - London Metropolitan University\gadgetshop1\GadgetShop
 
-Code
-
 3. I click the address bar, type:
 
 cmd
-
-Code
 
 …and press **Enter**.  
 This opens Command Prompt already inside the correct folder.
@@ -62,7 +58,6 @@ Inside Command Prompt, I compile everything with:
 
 javac *.java
 
-Code
 
 If there are no errors, this creates `.class` files in the same folder.
 
@@ -74,7 +69,6 @@ Once compiled, I run the GUI using:
 
 java GadgetShop
 
-Code
 
 The GadgetShop window opens, and I can:
 
@@ -102,7 +96,6 @@ In Git Bash, I compile the project the same way:
 
 javac *.java
 
-Code
 
 ---
 
