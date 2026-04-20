@@ -20,11 +20,15 @@
 Compile all Java files:
 
 bash
+
 javac *.java
+
 Run the program:
 
 bash
+
 java GadgetShop
+
 The GUI will launch. From there I can:
 
 Add Mobile and MP3 objects
@@ -38,6 +42,7 @@ Download music
 Test validation and dialog boxes
 
 Run instructions using BlueJ
+
 Open BlueJ and create a new project (e.g., CS4001_CW).
 
 Add the classes: Gadget, Mobile, MP3, GadgetShop.
